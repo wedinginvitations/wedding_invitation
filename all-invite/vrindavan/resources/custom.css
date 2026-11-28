@@ -1,0 +1,157 @@
+/* Personal invite overrides (Chetan & Pragati). Loaded after the theme CSS. */
+
+/* Hide the demo's "Back to design" link to the lovesolutions.in catalogue. */
+a[href^="/wedding-website-invite/"],
+[data-ls-catalogue-return] {
+    display: none !important;
+}
+
+/* Marathi: letter-spacing breaks Devanagari letters apart, so turn it off. */
+html:lang(mr) *,
+html:lang(mr) *::before,
+html:lang(mr) *::after {
+    letter-spacing: normal !important;
+}
+
+/* Couple photos (replaces the dress-code and map sections). */
+.ls-couple {
+    --ls-gold: #b8913f;
+    --ls-gold-soft: #e7d3a1;
+    position: relative;
+    padding-top: clamp(56px, 10vw, 96px);
+    padding-bottom: clamp(56px, 10vw, 96px);
+    text-align: center;
+    background:
+        radial-gradient(ellipse at 50% 0%, hsl(40 70% 92%) 0%, transparent 60%),
+        hsl(var(--background));
+    color: hsl(var(--foreground));
+    overflow: hidden;
+}
+.ls-couple-kicker {
+    font-size: 11px;
+    letter-spacing: .28em;
+    text-transform: uppercase;
+    color: hsl(var(--gold-soft));
+    margin: 0 0 10px;
+}
+:lang(mr) .ls-couple-kicker { letter-spacing: .08em; font-size: 13px; }
+.ls-couple-title {
+    font-size: clamp(36px, 9vw, 56px);
+    line-height: 1.1;
+    font-weight: 400;
+    margin: 0;
+}
+.ls-couple-divider {
+    display: block;
+    width: min(220px, 60vw);
+    height: auto;
+    margin: 14px auto 30px;
+}
+.ls-couple-grid {
+    display: grid;
+    gap: 28px;
+    max-width: 760px;
+    margin: 0 auto;
+}
+.ls-couple-frame {
+    margin: 0;
+    padding: 8px;
+    border-radius: 999px 999px 18px 18px;
+    background: linear-gradient(160deg, var(--ls-gold-soft), var(--ls-gold) 45%, #8a6a2a 100%);
+    box-shadow: 0 18px 40px -22px rgba(70, 50, 15, .55);
+}
+.ls-couple-frame img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 999px 999px 12px 12px;
+    border: 3px solid hsl(40 60% 96%);
+}
+/* Stagger the two arches slightly for a gallery feel on phones. */
+.ls-couple-frame:nth-child(odd) { margin-right: 8%; }
+.ls-couple-frame:nth-child(even) { margin-left: 8%; }
+.ls-couple-caption {
+    margin: 30px auto 0;
+    max-width: 30ch;
+    font-size: 15px;
+    line-height: 1.6;
+    font-style: italic;
+    color: hsl(var(--gold-soft));
+}
+@media (min-width: 640px) {
+    .ls-couple-grid { grid-template-columns: 1fr 1fr; align-items: start; }
+    .ls-couple-frame:nth-child(odd) { margin: 0; }
+    .ls-couple-frame:nth-child(even) { margin: 48px 0 0; }
+}
+
+/* "With Our Families" panel: both families and a welcome line. */
+.ls-fam-area {
+    left: 19% !important;
+    right: 19% !important;
+    top: 20vw !important;
+    bottom: 31vw !important;
+}
+@media (min-width: 768px) {
+    .ls-fam-area { top: 92px !important; bottom: 128px !important; }
+}
+.ls-fam-area > div { width: 100%; }
+.ls-fam-kicker {
+    font-size: 10px;
+    letter-spacing: .26em;
+    text-transform: uppercase;
+    color: hsl(var(--background) / .75);
+    margin: 0;
+}
+:lang(mr) .ls-fam-kicker { font-size: 13px; }
+.ls-fam-title {
+    font-size: clamp(26px, 7.4vw, 46px);
+    line-height: 1.02;
+    color: hsl(var(--background));
+    margin: 4px 0 0;
+}
+:lang(mr) .ls-fam-title { font-size: clamp(24px, 6.6vw, 40px); line-height: 1.15; }
+.ls-fam-family { margin-top: clamp(9px, 2.6vw, 18px); }
+.ls-fam-name {
+    font-size: clamp(18px, 5vw, 28px);
+    line-height: 1.1;
+    color: #f1d98e;
+    margin: 0;
+}
+.ls-fam-parents {
+    font-size: clamp(11px, 3.1vw, 15px);
+    line-height: 1.4;
+    color: hsl(var(--background) / .85);
+    margin: 4px auto 0;
+    max-width: 24ch;
+    text-wrap: balance;
+}
+:lang(mr) .ls-fam-parents { font-size: clamp(12px, 3.3vw, 16px); }
+.ls-fam-amp {
+    font-size: 11px;
+    color: #f1d98e;
+    margin: clamp(5px, 1.6vw, 10px) 0 0;
+    opacity: .9;
+}
+.ls-fam-amp + .ls-fam-family { margin-top: clamp(3px, 1.2vw, 8px); }
+.ls-fam-welcome {
+    font-size: clamp(12px, 3.3vw, 17px);
+    line-height: 1.45;
+    font-style: italic;
+    color: hsl(var(--background) / .9);
+    margin: clamp(10px, 3vw, 20px) auto 0;
+    max-width: 26ch;
+    text-wrap: balance;
+}
+:lang(mr) .ls-fam-welcome { font-style: normal; }
+
+/* Parents' names: the long groom line ran into the floral border at 10px.
+   Wrap it into a balanced block inside the cream panel and make it readable. */
+.hindu-parent-name {
+    font-size: 11.5px !important;
+    font-weight: 500 !important;
+    line-height: 1.4 !important;
+    max-width: min(250px, 68vw);
+    margin-inline: auto;
+    text-align: center;
+    text-wrap: balance;
+}

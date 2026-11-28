@@ -1,0 +1,468 @@
+{
+  "names": [
+    "Chetan",
+    "Pragati"
+  ],
+  "ampersand": "&",
+  "joiner": " & ",
+  "date": "2026-12-14",
+  "timezone": "Asia/Kolkata",
+  "venue": {
+    "name": "Shri Mata Kanyaka Sabhagruh",
+    "address": "Shri Mata Kanyaka Sabhagruh, Gondpipari, Chandrapur, Maharashtra, India",
+    "city": "Gondpipari",
+    "region": "Maharashtra"
+  },
+  "hero": {
+    "invocation": "॥ श्री गणेशाय नमः ॥",
+    "ganeshImage": "./assets/hindu-ganesh-gold.webp"
+  },
+  "schedule": {
+    "times": {
+      "weddingCeremony": "18:20",
+      "weddingAfterParty": null
+    }
+  },
+  "brand": {
+    "name": "Lovesolutions.in",
+    "url": "https://lovesolutions.in/"
+  },
+  "languages": [
+    {
+      "code": "en",
+      "label": "EN"
+    },
+    {
+      "code": "hi",
+      "label": "मराठी"
+    }
+  ],
+  "rsvp": {
+    "endpoint": "",
+    "replyBy": "2026-12-10"
+  },
+  "meta": {
+    "title": "Chetan & Pragati | Wedding Invitation",
+    "description": "Join Chetan & Pragati for their wedding at Shri Mata Kanyaka Sabhagruh, Gondpipari, Maharashtra on 14 December 2026.",
+    "siteUrl": "",
+    "image": "art/hero-first-frame.jpg",
+    "imageAlt": "Traditional Indian wedding artwork with Ganesh, floral decorations and wedding motifs.",
+    "imageWidth": 720,
+    "imageHeight": 1280
+  },
+  "copy": {
+    "en": {
+      "countdown.title": "Countdown",
+      "countdown.until": "Until {date}",
+      "countdown.days": "Days",
+      "countdown.hours": "Hours",
+      "countdown.minutes": "Minutes",
+      "countdown.seconds": "Seconds",
+      "story.title": "Our Story",
+      "story.p1": "Two hearts, two families and a beautiful journey brought us together.",
+      "story.p2": "With love, laughter, blessings and countless cherished moments, our bond grew stronger.",
+      "story.p3": "Our families helped turn our journey into a celebration we could all share.",
+      "story.p4": "Now, with their blessings, we begin a new chapter and can't wait to celebrate with you.",
+      "story.and": "and",
+      "events.title": "The Wedding",
+      "events.celebrationSubtitle": "VIVAH · WEDDING CEREMONY",
+      "events.openMaps": "View on Map",
+      "events.weddingName1": "{venueName}",
+      "events.weddingName2": "{venueCity}, {venueRegion}",
+      "events.weddingDate": "{weddingFull}",
+      "events.weddingDetail": "Join our families for the wedding rituals, blessings and pheras, followed by an evening of celebration.",
+      "program.sectionTitle": "Our Celebrations",
+      "program.sectionSubtitle": "{venueCity} · India Standard Time",
+      "program.sectionIntro": "Three days of traditions, blessings and joyful celebrations with our families and loved ones.",
+      "dress.title": "Dress Code",
+      "dress.subtitle": "Indian Festive",
+      "dress.cruiseTitle": "With Our",
+      "dress.cruiseTitle2": "Families",
+      "dress.cruiseDate": "{weddingDay}",
+      "dress.cruisePlace": "{couple}",
+      "dress.cruisePlace2": "{venueCity}, {venueRegion}",
+      "dress.intro": "Sarees, lehengas, kurtas and sherwanis are welcome. Wear something traditional and comfortable for the celebrations.",
+      "dress.cruiseNote": "With the blessings of our elders, we would love to celebrate this beautiful occasion with you.",
+      "rsvp.title": "RSVP",
+      "rsvp.subtitle": "Kindly reply by {replyByDate}",
+      "rsvp.attend": "Will you be joining us? *",
+      "rsvp.yes": "Delighted to accept",
+      "rsvp.no": "Regretfully unable to attend",
+      "rsvp.fullName": "Full name *",
+      "rsvp.enterName": "Enter your name",
+      "rsvp.howMany": "Number of guests in your party",
+      "rsvp.person1": "Principal guest",
+      "rsvp.personN": "Guest",
+      "rsvp.name": "Full name",
+      "rsvp.message": "A message for the couple",
+      "rsvp.messagePlaceholder": "We should be delighted to hear from you.",
+      "rsvp.sending": "Sending…",
+      "rsvp.send": "Submit Response",
+      "rsvp.error": "We were unable to record your response. Kindly try again.",
+      "rsvp.decrease": "Decrease",
+      "rsvp.increase": "Increase",
+      "confirm.thankYou": "With Gratitude",
+      "confirm.cantMake": "We are sorry to learn that you are unable to join us. You will be in our thoughts on the day.",
+      "confirm.thankResponse": "Thank you for your gracious response.",
+      "confirm.excited": "We are delighted that you will be celebrating with us.",
+      "confirm.thankPart": "Thank you for being part of our story.",
+      "confirm.lookForward": "We look forward to welcoming you on:",
+      "confirm.addCalendar": "Add to Calendar",
+      "confirm.plansChange": "Should your circumstances change, we would be grateful if you could notify us at your earliest convenience.",
+      "footer.madeBy": "Made with love by",
+      "hero.scroll": "Scroll down",
+      "music.play": "Play music",
+      "music.pause": "Pause music",
+      "rsvp.namesRequired": "Please enter each guest’s full name.",
+      "confirm.calendarTitle": "Wedding · {couple}",
+      "confirm.calendarDescription": "Wedding of {couple}",
+      "envelope.open": "Open the invitation",
+      "maps.title": "Event Venues",
+      "maps.subtitle": "Choose a celebration to find its pin.",
+      "maps.label": "Choose an event",
+      "maps.open": "Open in Google Maps",
+      "rsvp.phone": "Phone number",
+      "rsvp.phoneInvalid": "Please enter a valid phone number with 7 to 15 digits.",
+      "scroll.mode": "Auto-scroll",
+      "scroll.paused": "Paused",
+      "scroll.next": "Next",
+      "hero.inviteLine1": "WE INVITE YOU TO",
+      "hero.inviteLine2": "CELEBRATE OUR WEDDING",
+      "dress.main": "Indian Festive",
+      "dress.note": "Three celebrations, three days of joy.",
+      "dress.selectLook": "Choose a celebration outfit",
+      "dress.look": "Look",
+      "dress.previous": "Previous look",
+      "dress.next": "Next look",
+      "bell.ring": "Ring the temple bell",
+      "bell.hint": "Tap to ring",
+      "bell.unavailable": "Sound is unavailable.",
+      "loading.label": "Loading invitation",
+      "loading.error": "Could not load. Please retry.",
+      "loading.retry": "Retry loading",
+      "maps.region": "All celebration venues · tap a peacock pin",
+      "maps.zoomIn": "Zoom in",
+      "maps.zoomOut": "Zoom out",
+      "art.rsvpAlt": "Lotus flowers, brass diyas and traditional wedding decorations",
+      "app.frameTitle": "Chetan & Pragati wedding invitation",
+      "photos.kicker": "Two hearts · One journey",
+      "photos.title": "Together Always",
+      "photos.caption": "A few happy moments before our special day.",
+      "photos.alt1": "Chetan and Pragati cutting their celebration cake",
+      "photos.alt2": "Chetan and Pragati raising their joined hands on stage",
+      "families.kicker": "With warm regards",
+      "families.groomFamily": "Yashwantwar Family",
+      "families.groomParents": "Mrs. Sangeetatai & Mr. Gajananrao Kishtnaji Yashwantwar",
+      "families.brideFamily": "Sakhalwar Family",
+      "families.brideParents": "Mrs. Mangalatai & Mr. Ravindra Murlidhar Sakhalwar",
+      "families.welcome": "We warmly welcome you all to bless the couple!"
+    },
+    "hi": {
+      "countdown.title": "लग्नाची उलटी गणती",
+      "countdown.until": "{date} पर्यंत",
+      "countdown.days": "दिवस",
+      "countdown.hours": "तास",
+      "countdown.minutes": "मिनिटे",
+      "countdown.seconds": "सेकंद",
+      "story.title": "आमची कहाणी",
+      "story.p1": "दोन मने, दोन कुटुंबे आणि एका सुंदर प्रवासाने आम्हाला एकत्र आणले.",
+      "story.p2": "प्रेम, हास्य, आशीर्वाद आणि असंख्य आठवणींनी आमचे नाते अधिकच घट्ट होत गेले.",
+      "story.p3": "आमच्या कुटुंबियांच्या प्रेमाने आणि आशीर्वादाने हा प्रवास अधिक खास झाला.",
+      "story.p4": "आता त्यांच्या आशीर्वादाने आम्ही आयुष्याच्या नव्या पर्वाला सुरुवात करत आहोत आणि हा आनंद तुमच्यासोबत साजरा करण्यास उत्सुक आहोत.",
+      "story.and": "आणि",
+      "events.title": "शुभविवाह",
+      "events.celebrationSubtitle": "विवाह सोहळा",
+      "events.openMaps": "नकाशावर पहा",
+      "events.weddingName1": "{venueName}",
+      "events.weddingName2": "{venueCity}, {venueRegion}",
+      "events.weddingDate": "{weddingFull}",
+      "events.weddingDetail": "विवाहविधी, आशीर्वाद आणि सप्तपदीसाठी आमच्या कुटुंबियांसोबत सहभागी व्हा. त्यानंतर आपण सर्वजण मिळून आनंद साजरा करूया.",
+      "program.sectionTitle": "आमचे सोहळे",
+      "program.sectionSubtitle": "{venueCity} · भारतीय प्रमाणवेळ",
+      "program.sectionIntro": "कुटुंबीय आणि आप्तेष्टांसोबत परंपरा, आशीर्वाद आणि आनंदाने भरलेले तीन दिवस.",
+      "dress.title": "पेहराव",
+      "dress.subtitle": "पारंपरिक भारतीय पेहराव",
+      "dress.cruiseTitle": "आमच्या",
+      "dress.cruiseTitle2": "कुटुंबियांसोबत",
+      "dress.cruiseDate": "{weddingDay}",
+      "dress.cruisePlace": "{couple}",
+      "dress.cruisePlace2": "{venueCity}, {venueRegion}",
+      "dress.intro": "साडी, नऊवारी, कुर्ता किंवा शेरवानी असा पारंपरिक पेहराव करून या.",
+      "dress.cruiseNote": "वडीलधाऱ्यांच्या आशीर्वादाने हा आनंदसोहळा आपल्यासोबत साजरा करण्याची आमची इच्छा आहे.",
+      "rsvp.title": "उपस्थिती कळवा",
+      "rsvp.subtitle": "कृपया {replyByDate} पर्यंत कळवा",
+      "rsvp.attend": "आपण आमच्यासोबत सहभागी व्हाल का? *",
+      "rsvp.yes": "हो, आनंदाने येऊ",
+      "rsvp.no": "क्षमस्व, येऊ शकणार नाही",
+      "rsvp.fullName": "पूर्ण नाव *",
+      "rsvp.enterName": "आपले नाव लिहा",
+      "rsvp.howMany": "आपल्यासोबत किती पाहुणे येतील?",
+      "rsvp.person1": "मुख्य पाहुणे",
+      "rsvp.personN": "पाहुणे",
+      "rsvp.name": "पूर्ण नाव",
+      "rsvp.message": "वधू-वरांसाठी संदेश",
+      "rsvp.messagePlaceholder": "आपला संदेश वाचून आम्हाला आनंद होईल.",
+      "rsvp.sending": "पाठवत आहोत…",
+      "rsvp.send": "उत्तर पाठवा",
+      "rsvp.error": "आपले उत्तर नोंदवता आले नाही. कृपया पुन्हा प्रयत्न करा.",
+      "rsvp.decrease": "कमी करा",
+      "rsvp.increase": "वाढवा",
+      "confirm.thankYou": "मनःपूर्वक धन्यवाद",
+      "confirm.cantMake": "आपण येऊ शकणार नाही याचे वाईट वाटते. त्या दिवशी आम्ही आपली आठवण काढू.",
+      "confirm.thankResponse": "आपल्या उत्तराबद्दल धन्यवाद.",
+      "confirm.excited": "आपण आमच्यासोबत आनंद साजरा करणार याचा आम्हाला आनंद आहे.",
+      "confirm.thankPart": "आमच्या कहाणीचा भाग झाल्याबद्दल धन्यवाद.",
+      "confirm.lookForward": "या दिवशी आपले स्वागत करण्यास आम्ही उत्सुक आहोत:",
+      "confirm.addCalendar": "कॅलेंडरमध्ये जोडा",
+      "confirm.plansChange": "आपल्या योजनेत बदल झाल्यास कृपया आम्हाला लवकर कळवा.",
+      "footer.madeBy": "प्रेमाने बनवले",
+      "hero.scroll": "खाली जा",
+      "music.play": "संगीत सुरू करा",
+      "music.pause": "संगीत थांबवा",
+      "rsvp.namesRequired": "कृपया प्रत्येक पाहुण्याचे पूर्ण नाव लिहा.",
+      "confirm.calendarTitle": "शुभविवाह · {couple}",
+      "confirm.calendarDescription": "{couple} यांचा विवाह",
+      "envelope.open": "निमंत्रण उघडा",
+      "maps.title": "सोहळ्याची ठिकाणे",
+      "maps.subtitle": "नकाशावर ठिकाण पाहण्यासाठी सोहळा निवडा.",
+      "maps.label": "सोहळा निवडा",
+      "maps.open": "Google Maps मध्ये उघडा",
+      "rsvp.phone": "फोन नंबर",
+      "rsvp.phoneInvalid": "कृपया ७ ते १५ अंकी योग्य फोन नंबर लिहा.",
+      "scroll.mode": "ऑटो-स्क्रोल",
+      "scroll.paused": "थांबवले",
+      "scroll.next": "पुढील वेग",
+      "hero.inviteLine1": "आपणास सहकुटुंब सहपरिवार",
+      "hero.inviteLine2": "आमच्या विवाहसोहळ्याचे सादर निमंत्रण",
+      "dress.main": "पारंपरिक भारतीय पेहराव",
+      "dress.note": "तीन सोहळे, आनंदाचे तीन दिवस.",
+      "dress.selectLook": "सोहळ्याचा पेहराव निवडा",
+      "dress.look": "पेहराव",
+      "dress.previous": "मागील पेहराव",
+      "dress.next": "पुढील पेहराव",
+      "bell.ring": "मंदिराची घंटा वाजवा",
+      "bell.hint": "घंटा वाजवा",
+      "bell.unavailable": "आवाज उपलब्ध नाही.",
+      "loading.label": "निमंत्रण उघडत आहे",
+      "loading.error": "उघडता आले नाही. पुन्हा प्रयत्न करा.",
+      "loading.retry": "पुन्हा प्रयत्न करा",
+      "maps.region": "सर्व सोहळ्यांची ठिकाणे · पिनवर टॅप करा",
+      "maps.zoomIn": "झूम वाढवा",
+      "maps.zoomOut": "झूम कमी करा",
+      "art.rsvpAlt": "कमळाची फुले, पितळी दिवे आणि पारंपरिक विवाह सजावट",
+      "app.frameTitle": "चेतन आणि प्रगती विवाह निमंत्रण",
+      "photos.kicker": "दोन मने · एक प्रवास",
+      "photos.title": "सदैव सोबत",
+      "photos.caption": "आमच्या खास दिवसापूर्वीचे काही आनंदी क्षण.",
+      "photos.alt1": "चेतन आणि प्रगती केक कापताना",
+      "photos.alt2": "चेतन आणि प्रगती मंचावर हात उंचावून आनंद साजरा करताना",
+      "families.kicker": "स्वागतोत्सुक",
+      "families.groomFamily": "यशवंतवार परिवार",
+      "families.groomParents": "सौ. संगीताताई व श्री. गजाननराव किश्टनाजी यशवंतवार",
+      "families.brideFamily": "साखलवार परिवार",
+      "families.brideParents": "सौ. मंगलाताई व श्री. रविंद्र मुर्लीधर साखलवार",
+      "families.welcome": "वधू-वरांना आशीर्वाद देण्यासाठी आपणा सर्वांचे सहर्ष स्वागत!"
+    }
+  },
+  "parents": {
+    "groom": "(S/o Mrs. Sangeetatai & Mr. Gajananrao Kishtnaji Yashwantwar)",
+    "bride": "(D/o Mrs. Mangalatai & Mr. Ravindra Murlidhar Sakhalwar)"
+  },
+  "events": [
+    {
+      "id": "haldi",
+      "label": "Haldi",
+      "dayOffset": -1,
+      "time": "16:00",
+      "image": "./assets/hindu-haldi.webp",
+      "venue": "Family Residence",
+      "address": "Gondpipari, Chandrapur, Maharashtra, India",
+      "mapQuery": "Gondpipari, Chandrapur, Maharashtra, India",
+      "labelHi": "हळद",
+      "venueHi": "कुटुंबाचे निवासस्थान",
+      "coordinates": null
+    },
+    {
+      "id": "wedding",
+      "label": "Wedding",
+      "dayOffset": 0,
+      "time": "18:20",
+      "image": "./assets/hindu-wedding.webp",
+      "venue": "Shri Mata Kanyaka Sabhagruh",
+      "address": "Gondpipari, Chandrapur, Maharashtra, India",
+      "mapQuery": "Shri Mata Kanyaka Sabhagruh, Gondpipari, Chandrapur, Maharashtra, India",
+      "labelHi": "विवाह",
+      "venueHi": "श्री माता कन्यका सभागृह",
+      "coordinates": null
+    },
+    {
+      "id": "reception",
+      "label": "Reception",
+      "dayOffset": 1,
+      "time": null,
+      "image": "./assets/hindu-sangeet.webp",
+      "venue": null,
+      "address": "Gondpipari, Chandrapur, Maharashtra, India",
+      "mapQuery": "Reception venue, Gondpipari, Chandrapur, Maharashtra, India",
+      "labelHi": "स्वागत समारंभ",
+      "venueHi": "स्वागत समारंभ स्थळ",
+      "coordinates": null
+    }
+  ],
+  "localized": {
+    "hi": {
+      "names": [
+        "चेतन",
+        "प्रगती"
+      ],
+      "parents": {
+        "groom": "(सौ. संगीताताई व श्री. गजाननराव किश्टनाजी यशवंतवार यांचे चिरंजीव)",
+        "bride": "(सौ. मंगलाताई व श्री. रविंद्र मुर्लीधर साखलवार यांची कन्या)"
+      },
+      "venueName": "श्री माता कन्यका सभागृह",
+      "venueCity": "गोंडपिपरी",
+      "venueRegion": "चंद्रपूर, महाराष्ट्र",
+      "joiner": " आणि "
+    }
+  },
+  "schemaVersion": "1.0",
+  "wardrobe": {
+    "looks": [
+      {
+        "id": "haldi",
+        "label": "Haldi",
+        "description": "Soft yellows and warm ivory.",
+        "image": "haldi.webp",
+        "pieces": [
+          {
+            "name": "Turmeric-yellow lehenga",
+            "detail": "Lotus embroidery and ivory dupatta"
+          },
+          {
+            "name": "Ivory kurta",
+            "detail": "Bright yellow stole"
+          }
+        ]
+      },
+      {
+        "id": "wedding",
+        "label": "Wedding",
+        "description": "Rich jewel tones for the pheras.",
+        "image": "sangeet.webp",
+        "pieces": [
+          {
+            "name": "Peacock-blue lehenga",
+            "detail": "Gold threadwork and sheer dupatta"
+          },
+          {
+            "name": "Teal bandhgala",
+            "detail": "Peacock and lotus embroidery"
+          }
+        ]
+      },
+      {
+        "id": "reception",
+        "label": "Reception",
+        "description": "Champagne gold and a touch of rose.",
+        "image": "reception.webp",
+        "pieces": [
+          {
+            "name": "Ivory and rose lehenga",
+            "detail": "Gold embroidery and pink dupatta"
+          },
+          {
+            "name": "Ivory sherwani",
+            "detail": "Saffron stole and pearl details"
+          }
+        ]
+      }
+    ],
+    "localized": {
+      "hi": {
+        "haldi": {
+          "label": "हल्दी",
+          "description": "हल्का पीला और हाथीदाँत रंग।",
+          "pieces": [
+            {
+              "name": "हल्दी-पीला लहँगा",
+              "detail": "कमल की कढ़ाई और हाथीदाँत रंग का दुपट्टा"
+            },
+            {
+              "name": "हाथीदाँत रंग का कुर्ता",
+              "detail": "चमकीला पीला दुपट्टा"
+            }
+          ]
+        },
+        "wedding": {
+          "label": "विवाह",
+          "description": "फेरों के लिए गहरे, शाही रंग।",
+          "pieces": [
+            {
+              "name": "मोरपंखी नीला लहँगा",
+              "detail": "सुनहरी कढ़ाई और हल्का दुपट्टा"
+            },
+            {
+              "name": "टील बंदगला",
+              "detail": "मोर और कमल की कढ़ाई"
+            }
+          ]
+        },
+        "reception": {
+          "label": "रिसेप्शन",
+          "description": "सुनहरे रंग में गुलाबी झलक।",
+          "pieces": [
+            {
+              "name": "हाथीदाँत और गुलाबी लहँगा",
+              "detail": "सुनहरी कढ़ाई और गुलाबी दुपट्टा"
+            },
+            {
+              "name": "हाथीदाँत रंग की शेरवानी",
+              "detail": "केसरिया दुपट्टा और मोती"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "media": {
+    "introVideo": "./videos/ribbon-opening.mp4",
+    "heroVideo": "./videos/krishna-hero.mp4",
+    "confirmationVideo": null,
+    "music": "./assets/tum-prem-ho-flute.m4a",
+    "introPoster": "./art/intro-first-frame.jpg",
+    "heroPoster": "./art/hero-first-frame.jpg"
+  },
+  "$schema": "/all-invite/vrindavan/resources/runtime.schema.json",
+  "sections": {
+    "intro": true,
+    "hero": true,
+    "countdown": true,
+    "story": true,
+    "celebration": true,
+    "schedule": true,
+    "wardrobe": false,
+    "families": true,
+    "venues": false,
+    "rsvp": false,
+    "footer": true
+  },
+  "features": {
+    "autoScroll": true,
+    "music": true,
+    "languageSwitch": true
+  },
+  "couplePhotos": [
+    {
+      "src": "./assets/couple-cake.webp",
+      "altKey": "photos.alt1",
+      "width": 900,
+      "height": 1032
+    },
+    {
+      "src": "./assets/couple-together.webp",
+      "altKey": "photos.alt2",
+      "width": 862,
+      "height": 1314
+    }
+  ]
+}
